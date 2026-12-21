@@ -1,3 +1,24 @@
+## 6.4.18
+  - Update Netty dependency to 4.1.141.Final [#296](https://github.com/logstash-plugins/logstash-input-tcp/pull/296)
+
+## 6.4.17
+  - Update Netty dependency to 4.1.138.Final [#289](https://github.com/logstash-plugins/logstash-input-tcp/pull/289)
+
+## 6.4.16
+  - Fix for processing the HA Proxy protocol, considering the line can be split in multiple buffers. [#287](https://github.com/logstash-plugins/logstash-input-tcp/pull/287)
+
+## 6.4.15
+  - Update Netty dependency to 4.1.137.Final [#283](https://github.com/logstash-plugins/logstash-input-tcp/pull/283)
+
+## 6.4.14
+  - Update Netty dependency to 4.1.136.Final [#282](https://github.com/logstash-plugins/logstash-input-tcp/pull/282)
+
+## 6.4.13
+  - Update Netty dependency to 4.1.135.Final [#273](https://github.com/logstash-plugins/logstash-input-tcp/pull/273)
+
+## 6.4.12
+  - Update Netty dependency to 4.1.134.Final [#258](https://github.com/logstash-plugins/logstash-input-tcp/pull/258)
+
 ## 6.4.11
   - Update Netty dependency to 4.1.132.Final [#248](https://github.com/logstash-plugins/logstash-input-tcp/pull/248)
 
